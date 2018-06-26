@@ -46,7 +46,6 @@ $ cmake\
 $     -DALPSCore_DIR=/path/to/ALPSCore \
 $     -DCMAKE_INSTALL_PREFIX=/path/to/install/dir \
 $     -DCMAKE_CXX_COMPILER=/path/to/C++/compiler \
-$     -DEIGEN3_INCLUDE_DIR=/path/to//dir/of/Eigen \
 $    ../CT-INT
 $ make
 $ make test
