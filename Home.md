@@ -6,3 +6,4 @@ This is a C++ implementation of the interaction-expansion algorithm.
 
 ## Contents
 * [[Installation]]
+* [[Usage]]
