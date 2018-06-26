@@ -1,11 +1,9 @@
 # Table of Contents
 - [Requirements](#requirements)
-- [From package managers](#from-package-managers)
 - [Manual source installation](#manual-source-installation)
-- [Advanced options](#advanced-options)
 - [Trouble shooting](#trouble-shooting)
 
-## Requirements
+## <a ref="requirements">Requirements</a>
 ### C++11 compiler
 Modern C++ compier supporting C++11
 
@@ -27,7 +25,7 @@ MPI environment is required.
 * Mac OS X<br>
 To be written
 
-## Manual source installation
+## <a ref="manual-source-installation">Manual source installation</a>
 The solver depends on ALPSCore libraries and some Boost header-file only libraries.
 These libraries must be preinstalled.
 The CT-INT does NOT depend on any Boost binary libraries.
@@ -62,8 +60,7 @@ please use "-DEIGEN3_INCLUDE_DIR=/opt/local/include/eigen3".
 Please make sure that ALPSCore/CT-INT is going to be built with the same C++ standard
 as that used for building the ALPSCore libraries (>= C++11).
 
-
-## Trouble shooting
+## <a ref="trouble-shooting">Trouble shooting</a>
 * Some libraries are not found at runtime.<br>
 When you install the executalbe to your installation path by "make install", CMake removes the paths of dynamic libraries from the binary.
 When you launch "/path/to/install/dir/hybmat", some dynamic libraries which were visible in the build may not be found.
